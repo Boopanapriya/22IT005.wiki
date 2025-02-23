@@ -13,7 +13,7 @@
 5) create git init
 ![Screenshot 2025-02-23 124218](https://github.com/user-attachments/assets/4381e535-f890-4272-9c51-1cc60f3479f8)
 
-6) Text Document
+6) Text Document   
 ![Screenshot 2025-02-23 140539](https://github.com/user-attachments/assets/00238e92-356c-40e5-be2b-954b0e1181e0)
 
 
