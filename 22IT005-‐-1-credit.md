@@ -4,6 +4,8 @@ Git installation
 
 
 Docker installation
+![Screenshot 2025-02-23 120046](https://github.com/user-attachments/assets/347278c8-2a45-4911-94d3-ac567379bcef)
+
 
 
 Github Account
