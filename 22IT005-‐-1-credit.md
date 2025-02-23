@@ -1,6 +1,6 @@
 Git installation 
+![Screenshot 2025-02-23 115428](https://github.com/user-attachments/assets/ba1120ca-3be1-467d-a33b-fad02dd170f7)
 
-https://1drv.ms/i/c/3c0275339488e8bb/EYDpHsLAYLVDoEzcNdNJ8OIBFD-cDhQRQz4X7WD9lVA4uQ?e=Lui2q0
 
 Docker installation
 Github Account
