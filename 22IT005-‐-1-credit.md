@@ -1,4 +1,4 @@
-1) Git Installation 
+1) Git Installation  
 ![2025-02-23 (2)](https://github.com/user-attachments/assets/ec5f9c65-43ae-4c6d-8b05-5b76e951dee7)
 
 2) Docker Installation
@@ -7,7 +7,7 @@
 3) GitHub Account
 ![Screenshot 2025-02-23 140009](https://github.com/user-attachments/assets/0bac488d-58d4-4f7f-8bcd-61ffd6bd64d4)
 
-4) DockerHub Account
+4) Docker Account
 ![Screenshot 2025-02-23 124712](https://github.com/user-attachments/assets/39b91add-d927-4a29-bc7d-71b92f55fbbc)
 
 5) create git init
