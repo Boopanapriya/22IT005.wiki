@@ -17,5 +17,7 @@
 6)Text Document
 ![Screenshot 2025-02-23 124412](https://github.com/user-attachments/assets/86251647-6da1-4dcd-a18f-1d363fed6b1e)
 
-![Screenshot 2025-02-23 130008](https://github.com/user-attachments/assets/eafa8be6-4086-4b0c-832c-923945fb352d)
+7)created git add and git commit
+![Screenshot 2025-02-23 130146](https://github.com/user-attachments/assets/7f1f5737-16ea-4cb8-ad3b-1b496e2c8dfb)
+
 
