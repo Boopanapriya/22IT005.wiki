@@ -7,7 +7,7 @@
 
 3) docker pull nginx    
 
-![Screenshot 2025-03-01 105204](https://github.com/user-attachments/assets/bcf913df-5055-4ae5-8b43-ee6f7942e944)
+![Screenshot 2025-03-01 105204](https://github.com/user-attachments/assets/ef022a4a-ccbf-42bd-b453-223ce845fcc6)
 
 4) Download docker images    
 
