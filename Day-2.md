@@ -37,44 +37,61 @@
 
 ![Screenshot 2025-03-01 123405](https://github.com/user-attachments/assets/751c8a8d-50e6-41ea-911c-702cfdabf49f)
 
+![Screenshot 2025-03-01 123441](https://github.com/user-attachments/assets/c67c1931-bddc-4d8f-9bac-96bfa6fff809)
+
 11) Docker pull docker/getting-started   
   
-![Screenshot 2025-03-01 123441](https://github.com/user-attachments/assets/06d21c42-1920-4f0c-91a3-b28195c248f7)
+![Screenshot 2025-03-01 123647](https://github.com/user-attachments/assets/d32bffae-4735-4a01-bcc2-f3ba6a309079)
 
-12) Docker image ls    
+12) Docker image ls   
 
-![Screenshot 2025-03-01 123735](https://github.com/user-attachments/assets/64d26669-4b73-4837-bb12-8158631c9e92)
-
+![Screenshot 2025-03-01 123735](https://github.com/user-attachments/assets/99f8214f-b366-43ea-996e-ff46540f4144)
+   
 13) Docker run docker/getting-started    
 
-![Screenshot 2025-03-01 123757](https://github.com/user-attachments/assets/abed72ea-3107-4782-96cb-cb3d1f58e686)
+![Screenshot 2025-03-01 123757](https://github.com/user-attachments/assets/d67ffceb-8f61-4305-a937-0c18cd3224f5)
 
+14)docker rm
 
-14) Docker run -d docker/getting-started     
+![Screenshot 2025-03-01 123816](https://github.com/user-attachments/assets/f3a6d3c6-f0ed-4a62-9986-ad9dfe9ed51b)
+
+15) Docker run -d docker/getting-started     
    
-![Screenshot 2025-03-01 123816](https://github.com/user-attachments/assets/0a693f29-dea8-4af8-8e61-4b8c518f03a0)
+![Screenshot 2025-03-01 123832](https://github.com/user-attachments/assets/9f769490-06cd-4d19-bec4-25be6219bf56)
 
-15)Docker ps   
+16)Docker ps   
    
-![Screenshot 2025-03-01 124525](https://github.com/user-attachments/assets/c360572f-7936-48cf-abc4-1eebefa05852)
+![Screenshot 2025-03-01 124525](https://github.com/user-attachments/assets/bf704533-01a6-45f4-8cf4-38f1af183fa1)
 
-16) Docker run -d -p 80:80 docker/getting-started     
+
+17) Docker run -d -p 80:80 docker/getting-started     
  
-![Screenshot 2025-03-01 135136](https://github.com/user-attachments/assets/26e96bf4-90d0-4d9a-808d-374daa0ffd5f)
+![Screenshot 2025-03-01 124542](https://github.com/user-attachments/assets/8ef310d1-9485-4620-ad7b-daaf730702df)
 
-17)localhost:80:80    
+18)localhost:80:80    
 
-![Screenshot 2025-03-01 135152](https://github.com/user-attachments/assets/b5a399af-46ce-48bb-aadf-d6de05b5ed19)
+![Screenshot 2025-03-01 135152](https://github.com/user-attachments/assets/be03ce0d-1c92-43e8-bcfd-abc190cdc4fe)
 
-18)docker login    
+19)docker login   
+    
+![Screenshot 2025-03-01 140029](https://github.com/user-attachments/assets/a52f72a1-3442-4f60-aec3-d6dbb0ef95a5)
 
-![Screenshot 2025-03-01 140029](https://github.com/user-attachments/assets/55f52aec-0328-4ed0-bb53-1a3d2b8ae410)
+20)docker logout 
+ 
+![Screenshot 2025-03-01 140200](https://github.com/user-attachments/assets/82e0f4c8-ae29-44c0-9712-96429ac1dbb9)
 
-19)docker logout  
-   
-![Screenshot 2025-03-01 140200](https://github.com/user-attachments/assets/3d37b73f-e3cb-477a-b86d-193693205a4e)
 
-20)python -V
+21)python -V    
+
+![Screenshot 2025-03-01 151314](https://github.com/user-attachments/assets/f2860353-3a7d-4127-9cd1-f247474ff4f8)
+
+22)
+![Screenshot 2025-03-01 151109](https://github.com/user-attachments/assets/0ca783f9-642b-4165-a553-1aceb10b6b22)
+
+![Screenshot 2025-03-01 151032](https://github.com/user-attachments/assets/ef86775a-3f93-49af-9684-86b4391765d6)
+
+![Screenshot 2025-03-01 151014](https://github.com/user-attachments/assets/f2cdf782-a069-4fbb-9cb6-419f9794a8ce)
+
 
 
 
