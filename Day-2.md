@@ -72,7 +72,8 @@
 
 ![Screenshot 2025-03-01 140029](https://github.com/user-attachments/assets/55f52aec-0328-4ed0-bb53-1a3d2b8ae410)
 
-19)docker logout    
+19)docker logout  
+   
 ![Screenshot 2025-03-01 140200](https://github.com/user-attachments/assets/3d37b73f-e3cb-477a-b86d-193693205a4e)
 
 
