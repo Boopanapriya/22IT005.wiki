@@ -59,8 +59,14 @@
 15)Docker ps   
 ![Screenshot 2025-03-01 124525](https://github.com/user-attachments/assets/c360572f-7936-48cf-abc4-1eebefa05852)
 
-16) Docker run -d -p 80:80 docker/getting-started
+16) Docker run -d -p 80:80 docker/getting-started     
+ 
+![Screenshot 2025-03-01 135136](https://github.com/user-attachments/assets/26e96bf4-90d0-4d9a-808d-374daa0ffd5f)
+
 17)localhost:80:80
+
+![Screenshot 2025-03-01 135152](https://github.com/user-attachments/assets/b5a399af-46ce-48bb-aadf-d6de05b5ed19)
+
 
 
 
