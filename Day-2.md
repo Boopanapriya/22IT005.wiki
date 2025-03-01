@@ -34,9 +34,35 @@
 
 ![Screenshot 2025-03-01 114440](https://github.com/user-attachments/assets/a9bb1d24-11f0-49e3-a1c0-a8bfdaaa3a17)
 
-10) Docker ps -a    
+10) Docker ps -a   
 
 ![Screenshot 2025-03-01 114405](https://github.com/user-attachments/assets/2deac3d9-9570-47dd-a744-0cd3351bc99a)
+
+11) Docker pull docker/getting-started   
+  
+![Screenshot 2025-03-01 123538](https://github.com/user-attachments/assets/49b692a5-d629-4a3e-9d70-35b6f8e6d297)
+
+
+12) Docker image ls    
+
+![Screenshot 2025-03-01 123735](https://github.com/user-attachments/assets/64d26669-4b73-4837-bb12-8158631c9e92)
+
+13) Docker run docker/getting-started    
+
+![Screenshot 2025-03-01 123757](https://github.com/user-attachments/assets/abed72ea-3107-4782-96cb-cb3d1f58e686)
+
+
+14) Docker run -d docker/getting-started     
+   
+![Screenshot 2025-03-01 123816](https://github.com/user-attachments/assets/0a693f29-dea8-4af8-8e61-4b8c518f03a0)
+
+15)Docker ps   
+![Screenshot 2025-03-01 124525](https://github.com/user-attachments/assets/c360572f-7936-48cf-abc4-1eebefa05852)
+
+16) Docker run -d -p 80:80 docker/getting-started
+17)localhost:80:80
+
+
 
 
 
