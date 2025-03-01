@@ -37,21 +37,21 @@
 
 ![Screenshot 2025-03-01 123405](https://github.com/user-attachments/assets/751c8a8d-50e6-41ea-911c-702cfdabf49f)
 
+11)docker rm
+
 ![Screenshot 2025-03-01 123441](https://github.com/user-attachments/assets/c67c1931-bddc-4d8f-9bac-96bfa6fff809)
 
-11) Docker pull docker/getting-started   
+12) Docker pull docker/getting-started   
   
 ![Screenshot 2025-03-01 123647](https://github.com/user-attachments/assets/d32bffae-4735-4a01-bcc2-f3ba6a309079)
 
-12) Docker image ls   
+13) Docker image ls   
 
 ![Screenshot 2025-03-01 123735](https://github.com/user-attachments/assets/99f8214f-b366-43ea-996e-ff46540f4144)
    
-13) Docker run docker/getting-started    
+14) Docker run docker/getting-started    
 
 ![Screenshot 2025-03-01 123757](https://github.com/user-attachments/assets/d67ffceb-8f61-4305-a937-0c18cd3224f5)
-
-14)docker rm
 
 ![Screenshot 2025-03-01 123816](https://github.com/user-attachments/assets/f3a6d3c6-f0ed-4a62-9986-ad9dfe9ed51b)
 
