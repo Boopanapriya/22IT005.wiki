@@ -31,16 +31,15 @@
 
 9) docker container ls   
 
-![Screenshot 2025-03-01 114440](https://github.com/user-attachments/assets/a9bb1d24-11f0-49e3-a1c0-a8bfdaaa3a17)
+![Screenshot 2025-03-01 113425](https://github.com/user-attachments/assets/1adeb47a-838e-465f-a20d-265413c6baf6)
 
 10) Docker ps -a   
 
-![Screenshot 2025-03-01 114405](https://github.com/user-attachments/assets/2deac3d9-9570-47dd-a744-0cd3351bc99a)
+![Screenshot 2025-03-01 123405](https://github.com/user-attachments/assets/751c8a8d-50e6-41ea-911c-702cfdabf49f)
 
 11) Docker pull docker/getting-started   
   
-![Screenshot 2025-03-01 123538](https://github.com/user-attachments/assets/49b692a5-d629-4a3e-9d70-35b6f8e6d297)
-
+![Screenshot 2025-03-01 123441](https://github.com/user-attachments/assets/06d21c42-1920-4f0c-91a3-b28195c248f7)
 
 12) Docker image ls    
 
