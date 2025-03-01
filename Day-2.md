@@ -30,4 +30,13 @@
 
 ![Screenshot 2025-03-01 113425](https://github.com/user-attachments/assets/cd2e6928-bd87-4d4a-9719-18a3c07b6508)
 
+9) Docker container ls   
+
+![Screenshot 2025-03-01 114440](https://github.com/user-attachments/assets/a9bb1d24-11f0-49e3-a1c0-a8bfdaaa3a17)
+
+10) Docker ps -a    
+
+![Screenshot 2025-03-01 114405](https://github.com/user-attachments/assets/2deac3d9-9570-47dd-a744-0cd3351bc99a)
+
+
 
