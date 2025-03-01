@@ -17,19 +17,19 @@
 
 ![Screenshot 2025-03-01 112310](https://github.com/user-attachments/assets/e24fc616-ee8e-4b35-a41a-6f02f2ce757e)
 
-6) docker pulled images   
-
-![image](https://github.com/user-attachments/assets/28a45003-b912-4127-8361-b7731920fbec)
+6) docker pulled images  
+ 
+![Screenshot 2025-03-01 112520](https://github.com/user-attachments/assets/283127ee-5ab0-4ce5-854a-60476d466d75)
 
 7) Image Deleted    
 
-![Screenshot 2025-03-01 112546](https://github.com/user-attachments/assets/eb03ae99-078d-4a2e-9eb1-9ba7112e2109)
+![Screenshot 2025-03-01 112546](https://github.com/user-attachments/assets/33ac9f66-eb37-4ede-a4d8-ab45a1e40ce6)
 
-8) Docker run hello-world  
+8) docker run hello-world  
 
-![Screenshot 2025-03-01 113425](https://github.com/user-attachments/assets/cd2e6928-bd87-4d4a-9719-18a3c07b6508)
+![Screenshot 2025-03-01 113425](https://github.com/user-attachments/assets/e0aa78f9-326c-40dd-988d-97ebb2fc2b63)
 
-9) Docker container ls   
+9) docker container ls   
 
 ![Screenshot 2025-03-01 114440](https://github.com/user-attachments/assets/a9bb1d24-11f0-49e3-a1c0-a8bfdaaa3a17)
 
