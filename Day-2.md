@@ -76,6 +76,8 @@
    
 ![Screenshot 2025-03-01 140200](https://github.com/user-attachments/assets/3d37b73f-e3cb-477a-b86d-193693205a4e)
 
+20)python -V
+
 
 
 
