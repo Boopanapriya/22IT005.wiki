@@ -6,6 +6,6 @@
 
 ![Screenshot 2025-03-01 103659](https://github.com/user-attachments/assets/e03aa488-d500-44e1-9d14-83dbf19b4555)
 
-3)docker pull nginx   
+3) Docker pull nginx   
 
 ![Screenshot 2025-03-01 105204](https://github.com/user-attachments/assets/bcf913df-5055-4ae5-8b43-ee6f7942e944)
