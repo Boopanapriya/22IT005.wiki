@@ -10,11 +10,16 @@
 
 ![Screenshot 2025-03-01 105204](https://github.com/user-attachments/assets/bcf913df-5055-4ae5-8b43-ee6f7942e944)
 
-4) Docker images
+4) Docker images   
+
 ![Screenshot 2025-03-01 111422](https://github.com/user-attachments/assets/76e05bb8-7076-4e68-81d2-45ce5d27487f)
 
 5) Docker pull hello world
 
 ![Screenshot 2025-03-01 112310](https://github.com/user-attachments/assets/e24fc616-ee8e-4b35-a41a-6f02f2ce757e)
 
+
+![image](https://github.com/user-attachments/assets/28a45003-b912-4127-8361-b7731920fbec)
+
+![Screenshot 2025-03-01 112546](https://github.com/user-attachments/assets/eb03ae99-078d-4a2e-9eb1-9ba7112e2109)
 
