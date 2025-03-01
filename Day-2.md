@@ -2,9 +2,8 @@
     
 ![Screenshot 2025-03-01 102505](https://github.com/user-attachments/assets/ab8e29bd-6c83-4806-bfef-57d935488fd5)
 
-2) Docker images
-
-![Screenshot 2025-03-01 103659](https://github.com/user-attachments/assets/e03aa488-d500-44e1-9d14-83dbf19b4555)
+2) Docker images   
+![Screenshot 2025-03-01 103659](https://github.com/user-attachments/assets/9f4e8af2-64f3-4afd-94e3-863279820e75)
 
 3) docker pull nginx    
 
