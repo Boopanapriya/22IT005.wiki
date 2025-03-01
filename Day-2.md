@@ -6,7 +6,7 @@
 
 ![Screenshot 2025-03-01 103659](https://github.com/user-attachments/assets/e03aa488-d500-44e1-9d14-83dbf19b4555)
 
-3) Docker pull nginx    
+3) docker pull nginx    
 
 ![Screenshot 2025-03-01 105204](https://github.com/user-attachments/assets/bcf913df-5055-4ae5-8b43-ee6f7942e944)
 
@@ -14,11 +14,11 @@
 
 ![Screenshot 2025-03-01 111422](https://github.com/user-attachments/assets/76e05bb8-7076-4e68-81d2-45ce5d27487f)
 
-5) Docker pull hello-world   
+5) docker pull hello-world   
 
 ![Screenshot 2025-03-01 112310](https://github.com/user-attachments/assets/e24fc616-ee8e-4b35-a41a-6f02f2ce757e)
 
-6) Docker pulled images   
+6) docker pulled images   
 
 ![image](https://github.com/user-attachments/assets/28a45003-b912-4127-8361-b7731920fbec)
 
@@ -57,13 +57,14 @@
 ![Screenshot 2025-03-01 123816](https://github.com/user-attachments/assets/0a693f29-dea8-4af8-8e61-4b8c518f03a0)
 
 15)Docker ps   
+   
 ![Screenshot 2025-03-01 124525](https://github.com/user-attachments/assets/c360572f-7936-48cf-abc4-1eebefa05852)
 
 16) Docker run -d -p 80:80 docker/getting-started     
  
 ![Screenshot 2025-03-01 135136](https://github.com/user-attachments/assets/26e96bf4-90d0-4d9a-808d-374daa0ffd5f)
 
-17)localhost:80:80
+17)localhost:80:80    
 
 ![Screenshot 2025-03-01 135152](https://github.com/user-attachments/assets/b5a399af-46ce-48bb-aadf-d6de05b5ed19)
 
