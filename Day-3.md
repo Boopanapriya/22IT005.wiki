@@ -16,7 +16,10 @@
 
 ![Screenshot 2025-03-02 123135](https://github.com/user-attachments/assets/cefcb255-80f6-4f09-a158-42961e9bef0b)
 
-4)
+4)Create compose.yml
+
+![Screenshot 2025-03-02 142612](https://github.com/user-attachments/assets/5c201d18-b45a-467b-9461-c3967d8acb98)
+
 
 
 
