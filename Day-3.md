@@ -6,8 +6,8 @@
 
 
 2)create docker image   
+![Screenshot 2025-03-02 122725](https://github.com/user-attachments/assets/c66f4a78-2c3d-4ecc-a7ec-bed52bd9e608)
 
-![Screenshot 2025-03-02 123216](https://github.com/user-attachments/assets/d638b74b-cb3f-4711-904d-52a74fae7c26)
 
 
 3)docker login and push docker images
