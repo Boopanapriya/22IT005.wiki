@@ -20,6 +20,8 @@
 
 ![Screenshot 2025-03-02 142612](https://github.com/user-attachments/assets/5c201d18-b45a-467b-9461-c3967d8acb98)
 
+5)docker compose up
+![Screenshot 2025-03-02 144721](https://github.com/user-attachments/assets/e50a82d9-faa0-4658-9e3b-3f1fefabd64f)
 
 
 
