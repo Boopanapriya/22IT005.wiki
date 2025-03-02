@@ -23,5 +23,8 @@
 5)docker compose up
 ![Screenshot 2025-03-02 144721](https://github.com/user-attachments/assets/e50a82d9-faa0-4658-9e3b-3f1fefabd64f)
 
+6)docker compose up -d
+![Screenshot 2025-03-02 145034](https://github.com/user-attachments/assets/b1d7394a-64c8-4332-85fc-7b2c7f22dacd)
+
 
 
