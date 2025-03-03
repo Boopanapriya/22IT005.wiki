@@ -4,7 +4,8 @@
 
 ![Screenshot 2025-03-02 124054](https://github.com/user-attachments/assets/f2081255-a1d3-4675-9b39-21d0bf4b03fc)
 
-2)create docker image   
+2)create docker image  
+ 
 ![Screenshot 2025-03-02 122725](https://github.com/user-attachments/assets/c66f4a78-2c3d-4ecc-a7ec-bed52bd9e608)
 
 3)docker login and push docker images
@@ -15,14 +16,17 @@
 
 4)Create compose.yml
 
-![Screenshot 2025-03-02 151740](https://github.com/user-attachments/assets/c45346f8-bdbd-4d07-b0ae-26a07f085889)
+![Screenshot 2025-03-03 191004](https://github.com/user-attachments/assets/50178fb0-5154-46fa-8d0a-7c9abb661d48)
+
 
 5)docker compose up
-![Screenshot 2025-03-02 144721](https://github.com/user-attachments/assets/e50a82d9-faa0-4658-9e3b-3f1fefabd64f)
+
+![Screenshot 2025-03-03 191237](https://github.com/user-attachments/assets/883771fb-e027-4251-b225-adc6683268b5)
+
 
 6)docker compose up -d
-![Screenshot 2025-03-02 145034](https://github.com/user-attachments/assets/b1d7394a-64c8-4332-85fc-7b2c7f22dacd)
 
+![Screenshot 2025-03-03 191311](https://github.com/user-attachments/assets/b952cc98-a5d6-4d55-8d67-e63a7caa2d81)
 
 7)
 ![Screenshot 2025-03-02 150211](https://github.com/user-attachments/assets/ef654289-6df3-43c5-9863-5e249ff889e5)
